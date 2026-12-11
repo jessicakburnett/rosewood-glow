@@ -18,6 +18,11 @@ A cozy theme for Claude Code in soft rose, plum and candlelit gold, easy on the 
 
 ## Palette
 
+![The Rosewood Glow palette: ten color cards, each with its name, hex value and where it's used](images/palette.png)
+
+<details>
+<summary>Hex values as a table</summary>
+
 | Name | Color | Used for |
 |---|---|---|
 | Dusty rose | `#b0577f` | Links, buttons, your bubble edge |
@@ -30,6 +35,8 @@ A cozy theme for Claude Code in soft rose, plum and candlelit gold, easy on the 
 | Rose plum | `#4a2a45` | Your messages in dark mode |
 | Plum card | `#2a1f30` | Replies in dark mode |
 | Blush linen | `#f3e6e8` | Text in dark mode |
+
+</details>
 
 ## Install
 
