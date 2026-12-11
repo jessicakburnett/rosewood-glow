@@ -2,6 +2,12 @@
 
 A cozy theme for Claude Code in soft rose, plum and candlelit gold, easy on the eyes in light and dark mode. It follows the app's own light or dark setting.
 
+| Light mode | Dark mode |
+|---|---|
+| ![Rosewood Glow in light mode: rose bubbles and a lilac reply card over a blush, lilac and gold sky](images/light-mode.png) | ![Rosewood Glow in dark mode: rose plum bubbles and a plum reply card over a plum-to-gold sunset](images/dark-mode.png) |
+
+*Mock-ups drawn in the theme's own colors, not screenshots of the app.*
+
 ## What it changes
 
 - **A sky behind the chat:** a blush, lilac and gold gradient in light mode, and a plum-to-gold sunset in dark mode, seen through frosted-glass panels.
