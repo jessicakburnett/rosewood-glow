@@ -1,0 +1,10 @@
+{
+  "name": "rosewood-glow",
+  "version": "0.1.0",
+  "description": "A cozy theme of soft rose, plum and candlelit gold, easy on the eyes in light and dark.",
+  "author": { "name": "jessicakburnett" },
+  "homepage": "https://github.com/jessicakburnett/rosewood-glow",
+  "repository": "https://github.com/jessicakburnett/rosewood-glow",
+  "license": "MIT",
+  "keywords": ["theme", "pink", "purple", "gold", "cozy"]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "rosewood-glow",
+  "owner": { "name": "jessicakburnett" },
+  "plugins": [
+    {
+      "name": "rosewood-glow",
+      "source": "./",
+      "description": "A cozy theme of soft rose, plum and candlelit gold, easy on the eyes in light and dark."
+    }
+  ]
+}
